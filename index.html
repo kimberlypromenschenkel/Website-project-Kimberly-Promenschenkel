@@ -28,6 +28,41 @@
   padding: 100px;
   text-align: center;
 ">
+<style>
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+  }
+
+  button {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+</style>
+<section style="padding: 40px; max-width: 500px; margin: auto;">
+  <h2>Contact Me</h2>
+
+  <form>
+    <!-- Name -->
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Message -->
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Send Message</button>
+  </form>
+</section>
     <footer>
   <p>&copy; 2025 My Website</p>
 </footer>
